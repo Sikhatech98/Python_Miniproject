@@ -3,6 +3,7 @@
 Interactive Wedding Budget Planner with Python and Streamlit.
 
 This application helps users plan and manage wedding expenses efficiently by tracking spending, organizing categories, and visualizing spendings with interactive charts.
+
 ---
 ## **Features** 
 
